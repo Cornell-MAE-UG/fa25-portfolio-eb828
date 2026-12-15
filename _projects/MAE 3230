@@ -1,36 +1,304 @@
 ---
-layout: project
-title: "Fluid Mechanics Dissection: Weed Wacker"
-math: true
-description: "MAE 3230 - Introductory Fluid Mechanics"
-technologies: [Fluid Mechanics]
-image: /assets/images/fluidst.png
----
-## Table of Contents
-[Overview](#overview) — The device and what we plan to study
-[Plan](#plan) — What we will investigate
-[Progress](#progress) — Updates, photos, and the final video
+layout: null
+title: "Fluids: Gas-Powered String Trimmer Dissection"
+description: "Fluid Mechanics - Gas-Powered String Trimmer Dissection"
+technologies: [Fluid Mechanics, Mechanical Dissection, Engineering Analysis]
+permalink: /projects/fluids-string-trimmer/
+image: /assets/images/fluids.png
 ---
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Gas-Powered String Trimmer Dissection</title>
 
-# Overview
+<style>
+:root{
+  --bg:#f4f6f8;
+  --paper:#fff;
+  --ink:#202936;
+  --muted:#5d6877;
+  --line:#dce2e8;
+  --accent:#315f91;
+  --soft:#eaf1f7;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font:16px/1.62 Arial,Helvetica,sans-serif;
+}
+main{
+  max-width:1000px;
+  margin:28px auto;
+  padding:0 18px 55px;
+}
+header{
+  background:#e8eef4;
+  border:1px solid var(--line);
+  padding:28px;
+  border-radius:10px;
+  margin-bottom:22px;
+}
+h1{
+  font-size:2rem;
+  line-height:1.2;
+  margin:0 0 8px;
+  color:#1e3e5b;
+}
+h2{
+  font-size:1.5rem;
+  color:#1e3e5b;
+  border-bottom:2px solid var(--soft);
+  padding-bottom:7px;
+  margin-top:0;
+}
+h3{
+  font-size:1.12rem;
+  margin:22px 0 8px;
+  color:#294b6a;
+}
+p{margin:8px 0 13px}
+.small{color:var(--muted);font-size:.92rem}
+section{
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:10px;
+  padding:25px;
+  margin:18px 0;
+}
+ul{padding-left:22px}
+li{margin:7px 0}
+.note{
+  background:#f4f7fa;
+  border-left:4px solid var(--accent);
+  padding:12px 15px;
+  margin:14px 0;
+  border-radius:0 6px 6px 0;
+}
+.video{
+  position:relative;
+  width:100%;
+  padding-bottom:56.25%;
+  height:0;
+  overflow:hidden;
+  border-radius:8px;
+  margin:16px 0;
+  background:#e8eef4;
+}
+.video iframe{
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  border:0;
+  border-radius:8px;
+}
+figure{
+  margin:14px 0 22px;
+  background:#fafbfc;
+  border:1px solid var(--line);
+  padding:10px;
+  border-radius:8px;
+}
+figcaption{
+  font-size:.9rem;
+  color:var(--muted);
+  padding:8px 2px 2px;
+}
+footer{
+  text-align:center;
+  color:var(--muted);
+  font-size:.88rem;
+  padding:18px;
+}
+@media(max-width:680px){
+  section{padding:18px}
+  header{padding:21px}
+}
+</style>
+</head>
 
+<body>
+<main>
 
-For our fluid mechanics dissection (FMD), we are taking apart a **gas-powered weed wacker (string trimmer)**.
+<header>
+<h1>Gas-Powered String Trimmer Dissection</h1>
+<p><strong>Exploring fluid mechanics through the disassembly and analysis of a small gasoline-powered engine</strong></p>
+<p class="small">Fluids · Mechanical Dissection</p>
+<p>
+This project involved dissecting a gas-powered string trimmer to investigate
+how fluid mechanics principles are applied in a small internal combustion
+engine. Working as a group, we disassembled the equipment, identified its
+major components, and examined how air and fuel move through the carburetor
+and into the engine. The dissection provided an opportunity to connect
+classroom concepts such as continuity, pressure changes, and fluid flow
+with an actual mechanical system.
+</p>
+</header>
 
+<section>
+<h2>1. My Contributions</h2>
 
----
+<p>
+I contributed significantly to both the physical disassembly and the
+engineering analysis of the string trimmer. Much of my work focused on
+accessing the internal fluid-handling components, identifying their
+functions, and helping connect the physical design to the fluid mechanics
+principles discussed in class.
+</p>
 
+<h3>Disassembly and Component Identification</h3>
 
-# Plan
+<p>
+I handled a substantial portion of the initial disassembly, including
+removing the main outer housing that protected the venturi and surrounding
+engine components. Removing this housing allowed us to access the internal
+assembly and better understand how the different components were arranged
+and connected.
+</p>
 
+<p>
+I also helped disassemble the actual fluid-handling system. This included
+removing the fuel tank, labeling components as they were exposed, and
+removing surrounding parts to reveal the internal mechanisms of the
+carburetor. In particular, I helped expose the choke and throttle valves,
+as well as the carburetor insulator, so that we could examine their
+positions and understand their roles in controlling the engine's
+operation.
+</p>
 
+<ul>
+<li>Removed the protective outer housing to access the venturi and internal engine components.</li>
+<li>Helped remove the fuel tank and expose the fuel delivery system.</li>
+<li>Labeled components throughout the disassembly process to keep track of their locations and functions.</li>
+<li>Exposed the choke and throttle valves to examine how airflow is regulated.</li>
+<li>Helped reveal the carburetor insulator and surrounding connections between the carburetor and engine.</li>
+</ul>
 
+<h3>Fluid Mechanics Analysis</h3>
 
----
+<p>
+In addition to the physical teardown, I discussed the governing parameters
+and calculations associated with the fluid system in our dissection video.
+This involved examining how the geometry of the venturi affects fluid
+velocity and pressure, and how those changes allow fuel to be drawn into
+the incoming airflow.
+</p>
 
+<p>
+I focused on connecting the physical components to the underlying
+fluid mechanics concepts, particularly the continuity equation and
+Bernoulli's principle. These relationships help explain how changes in
+flow area affect velocity and pressure, which are important to the
+operation of a carburetor.
+</p>
 
-# Progress
+<p>
+The analysis also considered the parameters that influence the system,
+including flow rate, fluid density, cross-sectional area, velocity,
+pressure, and the operating positions of the choke and throttle valves.
+These concepts helped explain how the carburetor regulates the air-fuel
+mixture supplied to the engine.
+</p>
 
+<div class="note">
+<strong>Key takeaway:</strong> The project connected hands-on mechanical
+disassembly with the fluid mechanics principles governing air and fuel
+delivery. Rather than only identifying individual components, we examined
+how their geometry and operation work together to control the engine's
+intake process.
+</div>
+</section>
 
-This page is a work in progress. Photos, analysis, and our final video will be added as the project continues.
+<section>
+<h2>2. Dissection Walkthrough</h2>
+
+<p>
+The main video below presents our group's dissection and engineering
+analysis of the gas-powered string trimmer. It walks through the components
+we uncovered, explains their functions, and connects the carburetor and
+venturi to the governing fluid mechanics concepts.
+</p>
+
+<div class="video">
+<iframe
+src="https://www.youtube-nocookie.com/embed/NN051-J33M8"
+title="Gas-Powered String Trimmer Dissection and Explanation"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+allowfullscreen>
+</iframe>
+</div>
+
+<p class="small">
+This presentation focuses on the physical components of the string trimmer,
+the fluid flow through the carburetor, and the engineering principles
+used to analyze its operation.
+</p>
+</section>
+
+<section>
+<h2>3. Full Disassembly Process</h2>
+
+<p>
+Interested in seeing the complete teardown? The video below shows the
+disassembly process without narration, providing a closer look at how
+the string trimmer was taken apart and how its internal components
+were gradually exposed.
+</p>
+
+<div class="video">
+<iframe
+src="https://www.youtube-nocookie.com/embed/intWVWC71O0"
+title="Full Gas-Powered String Trimmer Disassembly"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+allowfullscreen>
+</iframe>
+</div>
+
+<p class="small">
+Full mechanical disassembly footage · Unedited process without narration.
+</p>
+</section>
+
+<section>
+<h2>4. Engineering Takeaways</h2>
+
+<p>
+Dissecting the string trimmer provided a practical way to understand how
+fluid mechanics principles are incorporated into everyday mechanical
+equipment. The carburetor was particularly interesting because it uses
+pressure and velocity changes to deliver fuel into the incoming airflow
+without requiring a separate electronic fuel injection system.
+</p>
+
+<p>
+The project also demonstrated how individual components serve different
+purposes within one integrated system. The choke and throttle valves
+regulate airflow under different operating conditions, while the venturi
+creates the pressure changes necessary for fuel delivery. Examining
+these components physically made it easier to understand how their
+geometry, positioning, and interaction influence the overall flow.
+</p>
+
+<p>
+Overall, the dissection reinforced the importance of connecting
+theoretical fluid mechanics equations to real engineering applications.
+It also provided valuable hands-on experience with mechanical
+disassembly, component identification, and collaborative technical
+analysis.
+</p>
+</section>
+
+<footer>
+Fluids · Gas-Powered String Trimmer Dissection
+</footer>
+
+</main>
+</body>
+</html>
+
