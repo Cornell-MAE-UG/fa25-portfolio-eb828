@@ -1,6 +1,6 @@
 ---
 layout: null
-title: "SHOCKing Discoveries: Shock Absorber System Dynamics"
+title: "MAE 3260"
 description: "MAE 3260 final project exploring shock absorber dissection, mathematical modeling, and system dynamics."
 technologies: [System Dynamics, Mechanical Dissection, Mathematical Modeling, MATLAB, Transfer Functions]
 permalink: /projects/shock-absorber-system-dynamics/
